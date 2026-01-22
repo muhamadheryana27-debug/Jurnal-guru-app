@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+requests
+streamlit
+pandas
+python-jose[cryptography]
+passlib[argon2]
+openpyxl
+python-multipart
